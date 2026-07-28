@@ -1,0 +1,55 @@
+<svg width="1000" height="260" viewBox="0 0 1000 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tlBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0b0f2e"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </linearGradient>
+    <linearGradient id="tlLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="260" fill="url(#tlBg)"/>
+
+  <text x="500" y="40" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#00E5FF">
+    CAREER TIMELINE
+  </text>
+
+  <line x1="100" y1="140" x2="900" y2="140" stroke="url(#tlLine)" stroke-width="2"/>
+
+  <!-- Node 1 -->
+  <circle cx="180" cy="140" r="9" fill="#00E5FF">
+    <animate attributeName="r" values="7;11;7" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="180" y="115" text-anchor="middle" font-family="Segoe UI" font-size="13" fill="#FFFFFF" font-weight="600">Learning to Code</text>
+  <text x="180" y="170" text-anchor="middle" font-family="Segoe UI" font-size="12" fill="#94A3B8">Foundations</text>
+
+  <!-- Node 2 -->
+  <circle cx="393" cy="140" r="9" fill="#7C3AED">
+    <animate attributeName="r" values="7;11;7" dur="2.5s" begin="0.3s" repeatCount="indefinite"/>
+  </circle>
+  <text x="393" y="115" text-anchor="middle" font-family="Segoe UI" font-size="13" fill="#FFFFFF" font-weight="600">Full Stack Development</text>
+  <text x="393" y="170" text-anchor="middle" font-family="Segoe UI" font-size="12" fill="#94A3B8">React · Node · APIs</text>
+
+  <!-- Node 3 -->
+  <circle cx="606" cy="140" r="9" fill="#3B82F6">
+    <animate attributeName="r" values="7;11;7" dur="2.5s" begin="0.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="606" y="115" text-anchor="middle" font-family="Segoe UI" font-size="13" fill="#FFFFFF" font-weight="600">Associate Software Engineer</text>
+  <text x="606" y="170" text-anchor="middle" font-family="Segoe UI" font-size="12" fill="#94A3B8">Current Role</text>
+
+  <!-- Node 4 -->
+  <circle cx="820" cy="140" r="9" fill="#00E5FF">
+    <animate attributeName="r" values="7;11;7" dur="2.5s" begin="0.9s" repeatCount="indefinite"/>
+  </circle>
+  <text x="820" y="115" text-anchor="middle" font-family="Segoe UI" font-size="13" fill="#FFFFFF" font-weight="600">AI Systems &amp; SaaS</text>
+  <text x="820" y="170" text-anchor="middle" font-family="Segoe UI" font-size="12" fill="#94A3B8">Now Building</text>
+
+  <text x="500" y="230" text-anchor="middle" font-family="Segoe UI" font-size="13" fill="#3B82F6" letter-spacing="1">
+    Next stop: scaling AI products that matter
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="4s" repeatCount="indefinite"/>
+  </text>
+</svg>

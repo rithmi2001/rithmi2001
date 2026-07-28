@@ -1,0 +1,54 @@
+<svg width="1000" height="200" viewBox="0 0 1000 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#0b0f2e"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="200" fill="url(#footBg)"/>
+
+  <!-- Back wave -->
+  <path fill="url(#waveGrad2)">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+      values="
+      M0,120 C 250,180 750,60 1000,120 L1000,200 L0,200 Z;
+      M0,140 C 250,60 750,180 1000,140 L1000,200 L0,200 Z;
+      M0,120 C 250,180 750,60 1000,120 L1000,200 L0,200 Z"/>
+  </path>
+
+  <!-- Front wave -->
+  <path fill="url(#waveGrad1)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="
+      M0,150 C 300,90 700,190 1000,150 L1000,200 L0,200 Z;
+      M0,160 C 300,200 700,100 1000,160 L1000,200 L0,200 Z;
+      M0,150 C 300,90 700,190 1000,150 L1000,200 L0,200 Z"/>
+  </path>
+
+  <!-- Glowing dots -->
+  <circle cx="120" cy="60" r="2.5" fill="#00E5FF">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="500" cy="40" r="2" fill="#7C3AED">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="860" cy="55" r="2.5" fill="#3B82F6">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Footer text -->
+  <text x="500" y="35" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#94A3B8" letter-spacing="1">
+    Designed &amp; engineered by Rithmi Thewarapperuma
+  </text>
+</svg>

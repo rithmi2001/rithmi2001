@@ -1,0 +1,24 @@
+<svg width="1000" height="80" viewBox="0 0 1000 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="partBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050816" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="80" fill="url(#partBg)"/>
+
+  <g fill="#00E5FF">
+    <circle cx="40" cy="20" r="2"><animate attributeName="cy" values="20;60;20" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="55" r="1.5"><animate attributeName="cy" values="55;15;55" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="260" cy="30" r="2.5"><animate attributeName="cy" values="30;65;30" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="380" cy="60" r="1.5"><animate attributeName="cy" values="60;20;60" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="500" cy="15" r="2"><animate attributeName="cy" values="15;55;15" dur="4s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#7C3AED">
+    <circle cx="600" cy="45" r="2"><animate attributeName="cy" values="45;10;45" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="20" r="1.5"><animate attributeName="cy" values="20;60;20" dur="5.2s" repeatCount="indefinite"/></circle>
+    <circle cx="840" cy="55" r="2.5"><animate attributeName="cy" values="55;15;55" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="940" cy="30" r="2"><animate attributeName="cy" values="30;65;30" dur="4.6s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+<svg width="1000" height="300" viewBox="0 0 1000 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0b0f2e"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </linearGradient>
+
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#3B82F6">
+        <animate attributeName="stop-color" values="#3B82F6;#00E5FF;#7C3AED;#3B82F6" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="300" fill="url(#bgGrad)"/>
+
+  <!-- Floating glow orbs -->
+  <circle cx="130" cy="60" r="140" fill="url(#glow1)">
+    <animate attributeName="cy" values="60;90;60" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="870" cy="240" r="160" fill="url(#glow2)">
+    <animate attributeName="cy" values="240;200;240" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Grid lines (AI dashboard feel) -->
+  <g stroke="#1c2340" stroke-width="1" opacity="0.5">
+    <line x1="0" y1="60" x2="1000" y2="60"/>
+    <line x1="0" y1="120" x2="1000" y2="120"/>
+    <line x1="0" y1="180" x2="1000" y2="180"/>
+    <line x1="0" y1="240" x2="1000" y2="240"/>
+  </g>
+
+  <!-- Scanning neon line -->
+  <rect x="0" y="0" width="4" height="300" fill="#00E5FF" opacity="0.7" filter="url(#softBlur)">
+    <animate attributeName="x" values="0;996;0" dur="9s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Orbit ring accent -->
+  <g transform="translate(500,150)">
+    <circle r="6" fill="#00E5FF">
+      <animateMotion dur="10s" repeatCount="indefinite" path="M 0 0 m -230, 0 a 230,90 0 1,0 460,0 a 230,90 0 1,0 -460,0"/>
+    </circle>
+    <ellipse rx="230" ry="90" fill="none" stroke="#7C3AED" stroke-width="1" opacity="0.35"/>
+  </g>
+
+  <!-- Name -->
+  <text x="500" y="140" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="url(#textGrad)">
+    Rithmi Thewarapperuma
+  </text>
+
+  <!-- Title -->
+  <text x="500" y="182" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#94A3B8" letter-spacing="2">
+    FULL STACK &amp; AI ENGINEER
+  </text>
+
+  <!-- Subtitle with fade animation -->
+  <text x="500" y="220" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#3B82F6">
+    Building intelligent systems, one commit at a time
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="4s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Bottom hairline -->
+  <line x1="150" y1="255" x2="850" y2="255" stroke="#00E5FF" stroke-width="1" opacity="0.4"/>
+</svg>

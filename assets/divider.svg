@@ -1,0 +1,22 @@
+<svg width="1000" height="40" viewBox="0 0 1000 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050816" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="85%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="19" width="1000" height="2" fill="url(#lineGrad)"/>
+
+  <circle cx="0" cy="20" r="5" fill="#00E5FF">
+    <animate attributeName="cx" values="0;1000;0" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#00E5FF;#7C3AED;#00E5FF" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="500" cy="20" r="3" fill="#3B82F6">
+    <animate attributeName="r" values="2;5;2" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>

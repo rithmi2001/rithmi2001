@@ -1,0 +1,42 @@
+<svg width="1000" height="90" viewBox="0 0 1000 90" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="statBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#101636"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </linearGradient>
+    <linearGradient id="statText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="90" fill="url(#statBg)"/>
+
+  <text x="500" y="53" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#statText)">
+    GITHUB DASHBOARD
+  </text>
+
+  <g fill="#7C3AED">
+    <rect x="430" y="70" width="4" height="10">
+      <animate attributeName="height" values="6;16;6" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="74;64;74" dur="1.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="460" y="70" width="4" height="14">
+      <animate attributeName="height" values="10;18;10" dur="1.3s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="70;62;70" dur="1.3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="490" y="70" width="4" height="8">
+      <animate attributeName="height" values="8;20;8" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="72;60;72" dur="1.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="520" y="70" width="4" height="12">
+      <animate attributeName="height" values="12;18;12" dur="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="68;62;68" dur="1.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="550" y="70" width="4" height="10">
+      <animate attributeName="height" values="7;17;7" dur="1.7s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="73;63;73" dur="1.7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

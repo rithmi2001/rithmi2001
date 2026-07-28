@@ -1,0 +1,30 @@
+<svg width="1000" height="130" viewBox="0 0 1000 130" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="contactBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f2e"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </linearGradient>
+    <linearGradient id="ctText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="130" rx="16" fill="url(#contactBg)"/>
+  <rect x="1" y="1" width="998" height="128" rx="15" fill="none" stroke="#1c2340"/>
+
+  <circle cx="500" cy="45" r="30" fill="none" stroke="#00E5FF" stroke-width="1.5" opacity="0.5">
+    <animate attributeName="r" values="26;36;26" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;0.1;0.6" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="500" y="55" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#ctText)">
+    LET'S BUILD SOMETHING
+  </text>
+  <text x="500" y="90" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#94A3B8" letter-spacing="2">
+    OPEN TO COLLABORATIONS · FREELANCE · FULL-TIME OPPORTUNITIES
+  </text>
+
+  <line x1="0" y1="8" x2="1000" y2="8" stroke="#7C3AED" stroke-width="1" opacity="0.4"/>
+  <line x1="0" y1="122" x2="1000" y2="122" stroke="#00E5FF" stroke-width="1" opacity="0.4"/>
+</svg>
